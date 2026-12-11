@@ -1,3 +1,6 @@
+## 1.0.4
+  - [DOC] Fix the heading of the `decimal_separator` option [#15](https://github.com/logstash-plugins/logstash-filter-bytes/pull/15)
+
 ## 1.0.3
  - [Doc] Fixes examples table layout [#10](https://github.com/logstash-plugins/logstash-filter-bytes/pull/10)
 
