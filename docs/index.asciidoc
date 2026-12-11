@@ -106,9 +106,10 @@ Name of the target field that will contain the storage size in bytes
 Which conversion method to use when converting to bytes. `binary` uses `1K = 1024B`. `metric` uses `1K = 1000B`.
 
 [id="plugins-{type}s-{plugin}-decimal_separator"]
-===== `source` 
+===== `decimal_separator`
 
   * Value type is <<string,string>>
+  * Value can be any of: `.`, `,`
   * Default value is `.`
 
 Separator, if any, used as the decimal. This value is only used if the plugin cannot guess the decimal
